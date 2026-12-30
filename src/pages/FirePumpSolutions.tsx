@@ -38,98 +38,50 @@ export default function FirePumpSolutions() {
 
   const solutionItems = [
     {
-      num: '01 / 08',
+      num: '01 / 04',
       title: {
         en: 'Packaged Fire Pump Sets',
         ar: 'مجموعات مضخات الحريق المعبأة'
       },
       desc: {
-        en: 'High-capacity, UL-listed and FM-approved packaged pump sets designed for continuous industrial reliability.',
-        ar: 'مجموعات مضخات حريق معبأة ومعتمدة من FM ومدرجة بـ UL مصممة للخدمة الصناعية المستمرة.'
+        en: 'UL-listed and FM-approved fire pump packages engineered to deliver reliable emergency water supply across industrial and commercial protection systems.',
+        ar: 'حزم مضخات حريق معتمدة من FM ومدرجة في UL مصممة لتوفير إمداد موثوق لمياه الطوارئ في أنظمة الحماية الصناعية والتجارية.'
       },
       image: '/PRODUCTS/SPP PUMPS/PACKAGED FIRE SETS.jpg'
     },
     {
-      num: '02 / 08',
+      num: '02 / 04',
       title: {
-        en: 'Vertical Turbine Fire Pumps',
-        ar: 'مضخات الحريق التوربينية الرأسية'
+        en: 'Horizontal & Vertical Fire Pumps',
+        ar: 'مضخات الحريق الأفقية والرأسية'
       },
       desc: {
-        en: 'Engineered for sub-surface water sources, deep sumps, reservoirs, and marine seawater intake applications.',
-        ar: 'مصممة لمصادر المياه الجوفية والآبار العميقة والخزانات وسحب مياه البحر في المنشآت الساحلية.'
+        en: 'Split-case, end-suction, and vertical turbine fire pump technologies selected according to required flow, head, and facility water source conditions.',
+        ar: 'تقنيات مضخات الحريق ذات الغلاف المنقسم والسحب الطرفي والتوربينية الرأسية المختارة وفقاً لمعدل التدفق والرفع وظروف مصدر المياه.'
       },
       image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
     },
     {
-      num: '03 / 08',
-      title: {
-        en: 'End Suction Fire Pump Packages',
-        ar: 'حزم مضخات الحريق ذات السحب الطرفي'
-      },
-      desc: {
-        en: 'Compact footprint, highly reliable single-stage fire pumps optimized for commercial buildings and industrial complexes.',
-        ar: 'مضخات حريق أحادية المرحلة مدمجة وعالية الموثوقية للمباني التجارية والمجمعات الصناعية.'
-      },
-      image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '04 / 08',
+      num: '03 / 04',
       title: {
         en: 'Pre-Packaged Fire Pump Houses',
         ar: 'محطات مضخات الحريق المعبأة مسبقاً'
       },
       desc: {
-        en: 'Fully pre-packaged, skid-mounted fire pump enclosures equipped with integrated piping, power, and controls.',
-        ar: 'محطات ضخ حريق متكاملة ومسبقة التجهيز داخل حاويات مزودة بالأنابيب والتحكم ولوحات التشغيل.'
+        en: 'Turnkey containerized and skid-mounted pump houses integrating electric or diesel drivers, controllers, piping, and certified safety instrumentation.',
+        ar: 'محطات ضخ جاهزة داخل حاويات وعلى قواعد معدنية تدمج المحركات الكهربائية أو الديزل ولوحات التحكم والأنابيب وأجهزة السلامة المعتمدة.'
       },
       image: '/PRODUCTS/SPP PUMPS/PRE-PACKAGED PUMP HOUSES.jpg'
     },
     {
-      num: '05 / 08',
+      num: '04 / 04',
       title: {
-        en: 'Diesel Engine Driven Pump Sets',
-        ar: 'مجموعات مضخات الحريق بمحركات الديزل'
+        en: 'Offshore & Industrial Deluge Systems',
+        ar: 'أنظمة الإغراق البحرية والصناعية'
       },
       desc: {
-        en: 'Heavy-duty emergency diesel sets with dual battery cranking and automated NFPA-compliant test controllers.',
-        ar: 'مجموعات طوارئ ديزل للخدمة الشاقة مزودة بنظام بدء تشغيل مزدوج ووحدات تحكم آلية مطابقة لـ NFPA.'
-      },
-      image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '06 / 08',
-      title: {
-        en: 'Electric Motor Driven Pump Sets',
-        ar: 'مجموعات مضخات الحريق بالمحركات الكهربائية'
-      },
-      desc: {
-        en: 'High-efficiency electric motor driven fire pumps featuring soft-starting and automatic transfer switch (ATS) integration.',
-        ar: 'مضخات حريق كهربائية عالية الكفاءة مع بدء تشغيل ناعم وتكامل كامل مع مفتاح التحويل التلقائي ATS.'
-      },
-      image: 'https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '07 / 08',
-      title: {
-        en: 'Jockey & Pressure Maintenance Pumps',
-        ar: 'مضخات التعويض والحفاظ على الضغط (Jockey)'
-      },
-      desc: {
-        en: 'High-head multistage pumps maintaining constant system pressure and preventing unnecessary main pump start cycles.',
-        ar: 'مضخات متعددة المراحل للحفاظ على ضغط الشبكة الثابت ومنع التشغيل غير المبرر لمضخات الحريق الرئيسية.'
-      },
-      image: 'https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '08 / 08',
-      title: {
-        en: 'Offshore & Marine Deluge Systems',
-        ar: 'أنظمة مضخات الإغراق للمنصات البحرية'
-      },
-      desc: {
-        en: 'Corrosion-resistant Super Duplex and Nickel-Aluminum Bronze fire pumps engineered for harsh offshore marine environments.',
-        ar: 'مضخات سبائك فائقة مقاومة لمياه البحر مصممة للغمر ومكافحة الحرائق في المنصات البحرية وسفن الإنتاج.'
+        en: 'Corrosion-resistant fire water pump packages built with specialized alloys to protect oil and gas platforms, refineries, and critical energy assets.',
+        ar: 'حزم مضخات مياه حريق مقاومة للتآكل مصنوعة من سبائك متخصصة لحماية منصات النفط والغاز والمصافي وأصول الطاقة الحيوية.'
       },
       image: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80'
     }
