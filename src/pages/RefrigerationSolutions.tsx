@@ -38,7 +38,19 @@ export default function RefrigerationSolutions() {
 
   const solutionItems = [
     {
-      num: '01 / 03',
+      num: '01 / 04',
+      title: {
+        en: 'Air Conditioning & Refrigeration',
+        ar: 'التكييف والتبريد الصناعي'
+      },
+      desc: {
+        en: 'Cooling and refrigeration technologies supporting temperature management requirements across commercial and industrial applications.',
+        ar: 'تقنيات التبريد وتكييف الهواء التي تدعم متطلبات إدارة درجات الحرارة عبر التطبيقات التجارية والصناعية.'
+      },
+      image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80'
+    },
+    {
+      num: '02 / 04',
       title: {
         en: 'Screw Refrigeration Packages',
         ar: 'حزم التبريد بالضواغط اللولبية'
@@ -50,7 +62,7 @@ export default function RefrigerationSolutions() {
       image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
     },
     {
-      num: '02 / 03',
+      num: '03 / 04',
       title: {
         en: 'Semi-Hermetic Reciprocating Compressors',
         ar: 'الضواغط الترددية شبه المحكمة'
@@ -62,7 +74,7 @@ export default function RefrigerationSolutions() {
       image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80'
     },
     {
-      num: '03 / 03',
+      num: '04 / 04',
       title: {
         en: 'KHIONE Screw Refrigeration Compressors',
         ar: 'ضواغط التبريد اللولبية KHIONE'
@@ -231,13 +243,13 @@ export default function RefrigerationSolutions() {
             <div className="space-y-4 text-start">
               <h2 className="text-3xl font-extrabold tracking-tight leading-tight">
                 {locale === 'ar'
-                  ? 'التكييف والتبريد الصناعي'
-                  : 'Air Conditioning & Refrigeration'}
+                  ? 'حلول هندسية متقدمة للتبريد الصناعي وسلاسل التبريد'
+                  : 'Engineering Solutions for Industrial Refrigeration'}
               </h2>
               <p className="text-slate-100 text-sm leading-relaxed">
                 {locale === 'ar'
-                  ? 'تقنيات التبريد وتكييف الهواء التي تدعم متطلبات إدارة درجات الحرارة عبر التطبيقات التجارية والصناعية.'
-                  : 'Cooling and refrigeration technologies supporting temperature management requirements across commercial and industrial applications.'}
+                  ? 'نقدم حزم ضواغط تبريد صناعية متقدمة وأنظمة أمونيا وحلول تبريد وتجميد موفرة للطاقة مصممة للعمل الشاق في أقسى البيئات.'
+                  : 'Delivering advanced ammonia compressor packages, process refrigeration skids, and energy-efficient cold chain solutions engineered for continuous industrial operations.'}
               </p>
             </div>
             <Link
