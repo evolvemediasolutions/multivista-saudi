@@ -9,7 +9,7 @@ export default function OpenPositions() {
         <section className="relative w-full h-[380px] sm:h-[420px] rounded-3xl overflow-hidden bg-slate-950 text-white flex items-center justify-center shadow-xl">
           <div className="absolute inset-0 bg-black/60 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80"
+            src="https://images.pexels.com/photos/8939107/pexels-photo-8939107.jpeg?auto=compress&cs=tinysrgb&w=1600"
             alt=""
             className="absolute inset-0 w-full h-full object-cover opacity-35"
           />

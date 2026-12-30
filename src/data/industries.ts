@@ -55,7 +55,7 @@ export const industriesData: Industry[] = [
       en: 'Ruggedized communications, safety automation, and heavy material transport systems.',
       ar: 'اتصالات متينة، وأتمتة السلامة، وأنظمة نقل المواد الثقيلة.'
     },
-    image: 'https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=600&q=80'
+    image: 'https://images.pexels.com/photos/19612315/pexels-photo-19612315/free-photo-of-cruise-ships-moored-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=800'
   },
   {
     id: 'construction',
@@ -64,7 +64,7 @@ export const industriesData: Industry[] = [
       en: 'Advanced composites and pump modules assisting core infrastructure and civil works across Saudi Arabia.',
       ar: 'المواد المركبة المتقدمة ووحدات المضخات التي تدعم البنية التحتية الأساسية والأعمال المدنية في المملكة.'
     },
-    image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=600&q=80'
+    image: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80'
   },
   {
     id: 'cement',
@@ -118,6 +118,6 @@ export const industriesData: Industry[] = [
       en: 'Highly reliable and silent HVAC chillers and process cooling configurations.',
       ar: 'مبردات HVAC هادئة وموثوقة للغاية وتكوينات تبريد العمليات.'
     },
-    image: 'https://images.unsplash.com/photo-1517840901100-8179e982acb7?auto=format&fit=crop&w=600&q=80'
+    image: 'https://images.unsplash.com/photo-1580674684081-7617fbf3d745?auto=format&fit=crop&w=800&q=80'
   }
 ]

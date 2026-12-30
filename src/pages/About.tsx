@@ -61,7 +61,7 @@ export default function About() {
         en: 'Serving as a critical partner for Saudi Arabia\'s massive industrial infrastructure expansion, aligned with Vision 2030.',
         ar: 'العمل كشريك أساسي لتوسيع البنية التحتية الصناعية الضخمة في المملكة العربية السعودية، تماشياً مع رؤية ٢٠٣٠.'
       },
-      image: 'https://images.unsplash.com/photo-1531535934200-870a25721de9?auto=format&fit=crop&w=600&q=80'
+      image: 'https://images.pexels.com/photos/8939110/pexels-photo-8939110.jpeg?auto=compress&cs=tinysrgb&w=800'
     }
   ]
 
@@ -159,7 +159,7 @@ export default function About() {
         <section className="relative w-full h-[450px] rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/65 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.unsplash.com/photo-1745750434535-5943ef2fd31a?auto=format&fit=crop&w=1200&q=80"
             alt=""
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -443,7 +443,7 @@ export default function About() {
         </div>
       </section>
 
-      <IndustrialChallengeCTA bgImage="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80" />
+      <IndustrialChallengeCTA bgImage="https://images.pexels.com/photos/1436119/pexels-photo-1436119.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 
     </div>
   )

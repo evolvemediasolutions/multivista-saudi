@@ -64,7 +64,7 @@ export default function Why3T() {
         <section className="relative w-full h-[450px] rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/60 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.pexels.com/photos/8939110/pexels-photo-8939110.jpeg?auto=compress&cs=tinysrgb&w=1200"
             alt=""
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -136,7 +136,7 @@ export default function Why3T() {
       <section className="py-24 relative overflow-hidden bg-slate-900 text-white flex items-center justify-center text-center">
         <div className="absolute inset-0 bg-black/75 z-10"></div>
         <img 
-          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80" 
+          src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80" 
           alt="" 
           className="absolute inset-0 w-full h-full object-cover"
         />
@@ -219,7 +219,7 @@ export default function Why3T() {
             {/* Top Left */}
             <div className="h-64 sm:h-80 rounded-3xl overflow-hidden shadow-sm relative group">
               <img 
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" 
+                src="https://images.pexels.com/photos/8939107/pexels-photo-8939107.jpeg?auto=compress&cs=tinysrgb&w=800" 
                 alt="Collaboration" 
                 className="w-full h-full object-cover transform group-hover:scale-103 transition-transform duration-550"
               />
@@ -227,7 +227,7 @@ export default function Why3T() {
             {/* Bottom Left */}
             <div className="h-64 sm:h-80 rounded-3xl overflow-hidden shadow-sm relative group">
               <img 
-                src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80" 
+                src="https://images.pexels.com/photos/16494371/pexels-photo-16494371/free-photo-of-worker-with-red-cap-standing-on-rooftop.jpeg?auto=compress&cs=tinysrgb&w=800" 
                 alt="Engineering analytics" 
                 className="w-full h-full object-cover transform group-hover:scale-103 transition-transform duration-550"
               />
@@ -237,7 +237,7 @@ export default function Why3T() {
             {/* Top Right */}
             <div className="h-64 sm:h-80 md:h-[332px] rounded-3xl overflow-hidden shadow-sm relative group">
               <img 
-                src="https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?auto=format&fit=crop&w=600&q=80" 
+                src="https://images.pexels.com/photos/8939108/pexels-photo-8939108.jpeg?auto=compress&cs=tinysrgb&w=800" 
                 alt="Brainstorming" 
                 className="w-full h-full object-cover transform group-hover:scale-103 transition-transform duration-550"
               />
@@ -245,7 +245,7 @@ export default function Why3T() {
             {/* Bottom Right */}
             <div className="h-64 sm:h-80 md:h-[332px] rounded-3xl overflow-hidden shadow-sm relative group">
               <img 
-                src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=600&q=80" 
+                src="https://images.pexels.com/photos/8939105/pexels-photo-8939105.jpeg?auto=compress&cs=tinysrgb&w=800" 
                 alt="Industrial Site" 
                 className="w-full h-full object-cover transform group-hover:scale-103 transition-transform duration-550"
               />

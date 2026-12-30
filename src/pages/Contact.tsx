@@ -89,7 +89,7 @@ export default function Contact() {
         <section className="relative w-full h-[450px] rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/60 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1517840901100-8179e982acb7?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80"
             alt=""
             className="absolute inset-0 w-full h-full object-cover"
           />

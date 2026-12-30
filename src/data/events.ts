@@ -93,7 +93,7 @@ export const eventsData: EventItem[] = [
         <p>يسعدنا الترحيب بكم في جناحنا رقم B-14 للاطلاع على الحلول المتكاملة وبرامج الدعم الهندسي المحلي.</p>
       `
     },
-    image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.pexels.com/photos/30554306/pexels-photo-30554306/free-photo-of-vibrant-dubai-marina-skyline-at-night.jpeg?auto=compress&cs=tinysrgb&w=1200',
     registrationUrl: 'https://www.sabic.com'
   },
   {
@@ -150,7 +150,7 @@ export const eventsData: EventItem[] = [
         </ul>
       `
     },
-    image: 'https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.pexels.com/photos/8939110/pexels-photo-8939110.jpeg?auto=compress&cs=tinysrgb&w=1200',
     registrationUrl: 'https://www.swfc.gov.sa'
   }
 ]

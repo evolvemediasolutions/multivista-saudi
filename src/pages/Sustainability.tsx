@@ -78,7 +78,7 @@ export default function Sustainability() {
     {
       slug: 'international-standards',
       title: { en: 'International Standards', ar: 'المعايير الدولية' },
-      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80'
+      image: 'https://images.pexels.com/photos/8939105/pexels-photo-8939105.jpeg?auto=compress&cs=tinysrgb&w=600'
     },
     {
       slug: 'process-optimization',
@@ -108,7 +108,7 @@ export default function Sustainability() {
         en: 'Our training programs helping build the next generation of Saudi engineers.',
         ar: 'برامجنا التدريبية التي تساهم في بناء الجيل القادم من المهندسين السعوديين.'
       },
-      image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=400&q=80'
+      image: 'https://images.pexels.com/photos/8939107/pexels-photo-8939107.jpeg?auto=compress&cs=tinysrgb&w=600'
     },
     {
       id: 3,
@@ -119,7 +119,7 @@ export default function Sustainability() {
         en: 'Establishing strict ethics guidelines for sourcing and partner evaluation.',
         ar: 'وضع إرشادات أخلاقية صارمة لعمليات الشراء وتقييم الشركاء.'
       },
-      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&q=80'
+      image: 'https://images.pexels.com/photos/8939110/pexels-photo-8939110.jpeg?auto=compress&cs=tinysrgb&w=600'
     },
     {
       id: 4,
@@ -146,7 +146,7 @@ export default function Sustainability() {
         <section className="relative w-full h-[450px] rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/60 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.unsplash.com/photo-1580674684081-7617fbf3d745?auto=format&fit=crop&w=1200&q=80"
             alt=""
             className="absolute inset-0 w-full h-full object-cover"
           />

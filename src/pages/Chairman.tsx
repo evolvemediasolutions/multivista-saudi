@@ -26,7 +26,7 @@ export default function Chairman() {
         <section className="relative w-full h-[450px] rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/60 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1507537297725-24a1c029d3ca?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.pexels.com/photos/8939110/pexels-photo-8939110.jpeg?auto=compress&cs=tinysrgb&w=1200"
             alt=""
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -51,7 +51,7 @@ export default function Chairman() {
               <div className="absolute inset-0 bg-brand-primary rounded-3xl transform translate-x-4 translate-y-4 -z-10 opacity-10 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-300"></div>
               <div className="rounded-3xl overflow-hidden shadow-xl border border-slate-100 bg-white">
                 <img
-                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80"
+                  src="https://images.pexels.com/photos/8939103/pexels-photo-8939103.jpeg?auto=compress&cs=tinysrgb&w=1200"
                   alt="Chairman of the Board"
                   className="w-full h-[450px] object-cover filter grayscale hover:grayscale-0 transition-all duration-500"
                 />
@@ -91,7 +91,7 @@ export default function Chairman() {
         </div>
       </section>
 
-      <IndustrialChallengeCTA bgImage="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" />
+      <IndustrialChallengeCTA bgImage="https://images.pexels.com/photos/1436119/pexels-photo-1436119.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 
     </div>
   )

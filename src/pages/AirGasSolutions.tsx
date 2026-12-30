@@ -90,7 +90,7 @@ export default function AirGasSolutions() {
           'معدات ضغط معتمدة وخالية تماماً من مخاطر الزيوت'
         ]
       },
-      image: 'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1000&q=80'
+      image: 'https://images.pexels.com/photos/27206533/pexels-photo-27206533/free-photo-of-stunning-panoramic-view-of-city-skyline-with-skyscrapers-and-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1000'
     },
     {
       id: 'auto-component',
@@ -202,7 +202,7 @@ export default function AirGasSolutions() {
           'تدقيق استهلاك الطاقة وإدارة ذكية لمستويات الضغط'
         ]
       },
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80'
+      image: 'https://images.unsplash.com/photo-1745750434535-5943ef2fd31a?auto=format&fit=crop&w=1000&q=80'
     },
     {
       id: 'cement',

@@ -501,7 +501,7 @@ export default function Home() {
             
             <div className="relative h-[480px] rounded-2xl overflow-hidden shadow-2xl border border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80"
+                src="https://images.pexels.com/photos/8939110/pexels-photo-8939110.jpeg?auto=compress&cs=tinysrgb&w=1000"
                 alt="3T Saudi industrial expertise"
                 className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
               />
