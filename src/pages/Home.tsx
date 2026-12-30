@@ -1,9 +1,9 @@
 import { useRef, useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/LanguageContext'
-import { ArrowRight, ArrowLeft, Shield, Lightbulb, Users, RefreshCw, ChevronLeft, ChevronRight, Cpu, Settings } from 'lucide-react'
-import { industriesData } from '../data/industries'
+import { ArrowRight, ArrowLeft, ChevronLeft, ChevronRight, Cpu, Settings } from 'lucide-react'
 import { solutionsData } from '../data/solutions'
+import { getInsights, getCachedInsights, type InsightItem } from '../services/graphql'
 import IndustrialChallengeCTA from '../components/ui/IndustrialChallengeCTA'
 import GlobalPresenceMap from '../components/GlobalPresenceMap'
 
@@ -11,7 +11,33 @@ export default function Home() {
   const { locale, dir } = useLanguage()
   const scrollRef = useRef<HTMLDivElement>(null)
   const [scrollProgress, setScrollProgress] = useState(0)
-  const [activeIndustryIndex, setActiveIndustryIndex] = useState(0)
+  const [homeInsights, setHomeInsights] = useState<InsightItem[]>(() => getCachedInsights().slice(0, 3))
+
+  useEffect(() => {
+    let mounted = true
+    const loadFreshInsights = () => {
+      getInsights().then((cmsPosts) => {
+        if (mounted && cmsPosts && cmsPosts.length > 0) {
+          setHomeInsights(cmsPosts.slice(0, 3))
+        }
+      })
+    }
+    loadFreshInsights()
+
+    const handleRevalidate = () => {
+      if (document.visibilityState === 'visible') {
+        loadFreshInsights()
+      }
+    }
+    window.addEventListener('focus', handleRevalidate)
+    document.addEventListener('visibilitychange', handleRevalidate)
+
+    return () => {
+      mounted = false
+      window.removeEventListener('focus', handleRevalidate)
+      document.removeEventListener('visibilitychange', handleRevalidate)
+    }
+  }, [])
 
   const handleScroll = () => {
     if (scrollRef.current) {
@@ -165,79 +191,6 @@ export default function Home() {
         ar: 'مجموعات مضخات حريق معتمدة من FM/UL ومحطات ضخ مسبقة التجهيز.'
       },
       slug: 'fire-pump-solutions'
-    }
-  ]
-
-  const principles = [
-    {
-      title: { en: 'Integrity', ar: 'النزاهة والشفافية' },
-      desc: {
-        en: 'Doing business responsibly and maintaining transparency.',
-        ar: 'العمل بمسؤولية والحفاظ على الشفافية المطلقة.'
-      },
-      icon: <Shield className="h-6 w-6" />
-    },
-    {
-      title: { en: 'Engineering Excellence', ar: 'التميز الهندسي' },
-      desc: {
-        en: 'Delivering solutions built around performance and reliability.',
-        ar: 'تقديم حلول هندسية متطورة مبنية على الأداء والموثوقية.'
-      },
-      icon: <Lightbulb className="h-6 w-6" />
-    },
-    {
-      title: { en: 'Customer Partnership', ar: 'الشراكة مع العميل' },
-      desc: {
-        en: 'Building lasting relationships through responsive support.',
-        ar: 'بناء علاقات دائمة ومثمرة من خلال الدعم السريع والمسؤول.'
-      },
-      icon: <Users className="h-6 w-6" />
-    },
-    {
-      title: { en: 'Continuous Improvement', ar: 'التطوير المستمر' },
-      desc: {
-        en: 'Strengthening our capabilities alongside our principal partners.',
-        ar: 'تعزيز وتطوير قدراتنا جنباً إلى جنب مع شركائنا الرئيسيين.'
-      },
-      icon: <RefreshCw className="h-6 w-6" />
-    }
-  ]
-
-  const events = [
-    {
-      title: { en: 'Engage to Excel', ar: 'التواصل للتميز' },
-      desc: {
-        en: 'Bringing teams and industry stakeholders together to exchange knowledge and strengthen collaboration.',
-        ar: 'الجمع بين الفرق والشركاء في قطاع الصناعة لتبادل المعرفة وتعزيز التعاون.'
-      }
-    },
-    {
-      title: { en: 'Partnering for Success', ar: 'الشراكة من أجل النجاح' },
-      desc: {
-        en: 'Building stronger relationships with our technology partners and customers.',
-        ar: 'بناء علاقات أقوى مع شركائنا التقنيين وعملائنا.'
-      }
-    },
-    {
-      title: { en: 'V Connect', ar: 'في كونكت' },
-      desc: {
-        en: 'Connecting expertise, technology and industry opportunities.',
-        ar: 'ربط الخبرات والتكنولوجيا والفرص الصناعية في السوق المحلي.'
-      }
-    },
-    {
-      title: { en: 'Technology Day', ar: 'يوم التكنولوجيا' },
-      desc: {
-        en: 'Showcasing technologies and engineering solutions for modern industry.',
-        ar: 'عرض التقنيات والحلول الهندسية للصناعة الحديثة.'
-      }
-    },
-    {
-      title: { en: 'Industry Expos', ar: 'المعارض الصناعية' },
-      desc: {
-        en: 'Participating in specialized exhibitions including Intersec and non-metallic industry events.',
-        ar: 'المشاركة في المعارض المتخصصة بما في ذلك معرض إنترسك وفعاليات قطاع الصناعات غير المعدنية.'
-      }
     }
   ]
 
@@ -700,214 +653,83 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. Industries Section (Redesigned matching user locations style screenshot) */}
-      <section className="py-24 bg-brand-secondary text-white my-12 font-sans relative overflow-hidden">
-        {/* Subtle dotted watermark pattern container */}
-        <div className="absolute inset-0 opacity-5 pointer-events-none bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
-        
-        <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            
-            {/* Left side: Heading, Description, CTA, and Navigation controls */}
-            <div className="lg:col-span-5 space-y-6 text-start">
-              <span className="text-xs font-bold text-brand-accent uppercase tracking-widest block">
-                {locale === 'ar' ? 'القطاعات التي نخدمها' : 'INDUSTRIES WE SERVE'}
-              </span>
-              <h2 className="text-4xl font-extrabold tracking-tight">
-                {locale === 'ar' ? 'خبرات هندسية لمختلف القطاعات' : 'Engineering Expertise Across Industry'}
-              </h2>
-              <p className="text-slate-350 leading-relaxed text-sm">
-                {locale === 'ar'
-                  ? 'ندعم المنشآت والعمليات الصناعية في المملكة بمنتجات عالية الجودة متوافقة مع المعايير العالمية لمختلف القطاعات.'
-                  : 'Delivering robust engineering support, utility configurations, and standard-compliant products tailored for Saudi Arabia\'s core industrial markets.'}
-              </p>
-              
-              <div className="pt-2 flex flex-wrap items-center gap-4">
-                <Link
-                  to={localizedPath('/industries')}
-                  className="px-6 py-2.5 bg-white text-brand-secondary hover:bg-slate-50 font-bold text-sm rounded-lg transition-colors shadow"
-                >
-                  {locale === 'ar' ? 'استكشف القطاعات' : 'Explore Industries'}
-                </Link>
-                
-                {/* Arrow navigation triggers */}
-                <div className="flex items-center gap-2">
-                  <button
-                    onClick={() => setActiveIndustryIndex((prev) => (prev - 1 + industriesData.length) % industriesData.length)}
-                    className="h-10 w-10 border border-white/20 text-white hover:bg-white/10 active:scale-95 rounded-lg flex items-center justify-center transition-all cursor-pointer"
-                    aria-label="Previous industry"
-                  >
-                    <ChevronLeft className="h-5 w-5" />
-                  </button>
-                  <span className="text-xs font-mono text-slate-400">
-                    {String(activeIndustryIndex + 1).padStart(2, '0')} / {String(industriesData.length).padStart(2, '0')}
-                  </span>
-                  <button
-                    onClick={() => setActiveIndustryIndex((prev) => (prev + 1) % industriesData.length)}
-                    className="h-10 w-10 border border-white/20 text-white hover:bg-white/10 active:scale-95 rounded-lg flex items-center justify-center transition-all cursor-pointer"
-                    aria-label="Next industry"
-                  >
-                    <ChevronRight className="h-5 w-5" />
-                  </button>
-                </div>
-              </div>
-            </div>
+      {/* 5. Insights Section (Before Final CTA) */}
+      <section className="py-20 px-4 max-w-[1360px] mx-auto my-8 font-sans">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 text-start">
+          <div className="space-y-3 max-w-2xl">
+            <span className="text-xs font-bold text-brand-primary uppercase tracking-widest block">
+              {locale === 'ar' ? 'الآراء والأفكار' : 'INSIGHTS'}
+            </span>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight leading-tight">
+              {locale === 'ar' ? 'المقالات الأخيرة والآراء الصناعية' : 'Latest Articles & Industry Perspectives'}
+            </h2>
+            <p className="text-slate-500 text-sm sm:text-base leading-relaxed">
+              {locale === 'ar'
+                ? 'ابقَ على اطلاع بالتحليلات والمقالات المفصلة حول أحدث تقنيات الأتمتة والتبريد والعمليات الصناعية.'
+                : 'Stay up to date with the latest advancements in industrial automation, process cooling, and engineering excellence.'}
+            </p>
+          </div>
 
-            {/* Right side: White card containing active industry preview (mimics screenshot card style) */}
-            <div className="lg:col-span-7">
-              <div className="bg-white text-slate-900 rounded-3xl p-8 shadow-2xl border border-slate-100/50 space-y-6">
-                
-                <div className="space-y-2 text-start">
-                  <h3 className="text-2xl font-extrabold text-slate-950 tracking-tight">
-                    {locale === 'ar' 
-                      ? industriesData[activeIndustryIndex]?.name.ar 
-                      : industriesData[activeIndustryIndex]?.name.en}
-                  </h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">
-                    {locale === 'ar' 
-                      ? industriesData[activeIndustryIndex]?.description.ar 
-                      : industriesData[activeIndustryIndex]?.description.en}
+          <Link
+            to={localizedPath('/insights')}
+            className="inline-flex items-center gap-2 px-6 py-3 bg-brand-secondary hover:bg-brand-primary text-white font-bold text-sm rounded-lg transition-colors self-start md:self-auto flex-shrink-0"
+          >
+            <span>{locale === 'ar' ? 'عرض جميع المقالات' : 'Explore Insights'}</span>
+            {dir === 'rtl' ? <ArrowLeft className="h-4 w-4" /> : <ArrowRight className="h-4 w-4" />}
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {homeInsights.map((post) => (
+            <div
+              key={post.id}
+              className="bg-white border border-slate-100 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group hover:-translate-y-1 text-start"
+            >
+              <Link
+                to={localizedPath(`/insights/${post.slug || post.id}`)}
+                className="h-52 overflow-hidden relative block"
+              >
+                <img
+                  src={post.image}
+                  alt={post.title[locale]}
+                  className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                />
+              </Link>
+              <div className="p-6 sm:p-8 flex flex-col flex-1 justify-between space-y-4">
+                <div className="space-y-3">
+                  <span className="inline-flex px-3 py-1 bg-brand-light text-brand-primary text-[10px] font-extrabold rounded-md uppercase tracking-wider">
+                    {post.tag[locale]}
+                  </span>
+                  <Link
+                    to={localizedPath(`/insights/${post.slug || post.id}`)}
+                    className="block group-hover:text-brand-primary transition-colors"
+                  >
+                    <h3 className="text-lg font-bold text-slate-950 leading-snug line-clamp-2">
+                      {post.title[locale]}
+                    </h3>
+                  </Link>
+                  <p className="text-slate-500 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                    {post.desc[locale]}
                   </p>
                 </div>
 
-                <div className="h-64 sm:h-80 rounded-2xl overflow-hidden relative shadow-sm border border-slate-100">
-                  <img
-                    src={industriesData[activeIndustryIndex]?.image || industriesData[0].image}
-                    alt=""
-                    className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500"
-                  />
+                <div className="flex items-center justify-between pt-4 border-t border-slate-100">
+                  <span className="text-slate-400 text-xs font-semibold">{post.date[locale]}</span>
+                  <Link
+                    to={localizedPath(`/insights/${post.slug || post.id}`)}
+                    className="text-brand-primary hover:text-brand-secondary font-bold text-xs uppercase tracking-wider inline-flex items-center gap-1"
+                  >
+                    <span>{locale === 'ar' ? 'اقرأ المزيد' : 'Read More'}</span>
+                    <span>{dir === 'rtl' ? '←' : '→'}</span>
+                  </Link>
                 </div>
-
               </div>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
-      {/* 6. Vision / Mission Section (Redesigned with premium image backgrounds and overlays) */}
-      <section className="py-20 px-4 max-w-[1360px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 my-12 font-sans">
-        
-        {/* Vision Card */}
-        <div className="relative rounded-3xl overflow-hidden shadow-xl min-h-[300px] flex flex-col justify-end p-8 sm:p-10 group border border-slate-800">
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/85 to-brand-secondary/40 z-10"></div>
-          <img
-            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80"
-            alt=""
-            className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
-          />
-          <div className="relative z-20 space-y-3 text-start">
-            <span className="text-xs font-bold text-brand-accent uppercase tracking-widest block">
-              {locale === 'ar' ? 'رؤيتنا' : 'OUR VISION'}
-            </span>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-              {locale === 'ar' ? 'نضع معايير جديدة للتميز' : 'Setting the Benchmark'}
-            </h3>
-            <p className="text-slate-200 leading-relaxed text-sm max-w-xl">
-              {locale === 'ar'
-                ? 'أن نصبح رواداً في خدمة ودعم العملاء من خلال توفير الوصول إلى منتجات وخدمات عالمية المستوى تمثل الجودة والابتكار.'
-                : 'To become a leader in customer service and support by providing access to world-class products and services representing quality and innovation.'}
-            </p>
-          </div>
-          {/* Subtle top brand accent line */}
-          <div className="absolute top-0 left-0 right-0 h-1 bg-brand-accent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
-        </div>
-
-        {/* Mission Card */}
-        <div className="relative rounded-3xl overflow-hidden shadow-xl min-h-[300px] flex flex-col justify-end p-8 sm:p-10 group border border-slate-800">
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/85 to-brand-secondary/40 z-10"></div>
-          <img
-            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80"
-            alt=""
-            className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
-          />
-          <div className="relative z-20 space-y-3 text-start">
-            <span className="text-xs font-bold text-brand-accent uppercase tracking-widest block">
-              {locale === 'ar' ? 'رسالتنا' : 'OUR MISSION'}
-            </span>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-              {locale === 'ar' ? 'قيمة مستدامة لعملائنا' : 'Creating Sustainable Customer Value'}
-            </h3>
-            <p className="text-slate-200 leading-relaxed text-sm max-w-xl">
-              {locale === 'ar'
-                ? 'خلق قيمة لعملائنا من خلال حلول هندسية عالمية المستوى وخدمات دعم متميزة تتميز بالموثوقية والاستدامة والجدوى الاقتصادية.'
-                : 'To create value for our customers through world-class engineering solutions and outstanding support services that are reliable, sustainable and cost-effective.'}
-            </p>
-          </div>
-          {/* Subtle top brand accent line */}
-          <div className="absolute top-0 left-0 right-0 h-1 bg-brand-accent transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
-        </div>
-
-      </section>
-
-      {/* 7. Core Principles Section (Redesigned with Brand Secondary and Dotted Watermark) */}
-      <section className="bg-brand-secondary text-white py-20 px-4 my-10 relative overflow-hidden font-sans">
-        {/* Subtle dotted watermark pattern container */}
-        <div className="absolute inset-0 opacity-5 pointer-events-none bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
-
-        <div className="max-w-[1360px] mx-auto space-y-16 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7 space-y-3 text-start">
-              <span className="text-xs font-bold text-brand-accent uppercase tracking-widest block">
-                {locale === 'ar' ? 'نهج 3T' : 'THE 3T WAY'}
-              </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
-                {locale === 'ar' ? 'التميز التشغيلي. والشفافية في كل خطوة.' : 'Operational Excellence. Built on Transparency.'}
-              </h2>
-            </div>
-            <p className="lg:col-span-5 text-slate-300 text-base leading-relaxed text-start lg:max-w-sm lg:justify-self-end">
-              {locale === 'ar'
-                ? 'يرتكز نهجنا على مبدأين أساسيين: التميز التشغيلي والشفافية. يوجهان طريقة عملنا - بدءاً من الاستفسار الأول للعميل وحتى تسليم الحلول والدعم المستمر.'
-                : 'Our approach is anchored by two principles: operational excellence and transparency. They guide how we work—from the first customer enquiry through solution delivery and ongoing support.'}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {principles.map((pr, idx) => (
-              <div 
-                key={idx} 
-                className="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm space-y-4 hover:-translate-y-1.5 hover:bg-white/10 hover:border-brand-accent transition-all duration-300 shadow-md hover:shadow-xl cursor-pointer group text-start"
-              >
-                <div className="text-brand-accent transform group-hover:scale-110 transition-transform duration-300">{pr.icon}</div>
-                <h3 className="text-lg font-bold text-white group-hover:text-brand-accent transition-colors">{pr.title[locale]}</h3>
-                <p className="text-xs text-slate-300 leading-relaxed">{pr.desc[locale]}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 8. Events Section */}
-      <section className="py-20 px-4 max-w-[1360px] mx-auto my-10">
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <span className="text-xs font-bold text-brand-primary uppercase tracking-widest block">
-            {locale === 'ar' ? 'فعاليات 3T' : '3T EVENTS'}
-          </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            {locale === 'ar' ? 'نتواصل. نتعاون. نبتكر.' : 'Connect. Collaborate. Innovate.'}
-          </h2>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {events.map((ev, idx) => (
-            <div key={idx} className="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow space-y-3">
-              <h3 className="text-lg font-bold text-slate-950">{ev.title[locale]}</h3>
-              <p className="text-xs text-slate-500 leading-relaxed">{ev.desc[locale]}</p>
             </div>
           ))}
         </div>
-
-        <div className="text-center mt-12">
-          <Link
-            to={localizedPath('/events')}
-            className="inline-flex items-center gap-2 px-6 py-3 bg-brand-secondary hover:bg-brand-primary text-white font-bold rounded-lg transition-colors"
-          >
-            {locale === 'ar' ? 'استكشف الفعاليات' : 'Explore Events'}
-          </Link>
-        </div>
       </section>
 
-      {/* 9. Final CTA */}
+      {/* Final CTA */}
       <IndustrialChallengeCTA bgImage="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" />
 
     </div>
