@@ -38,76 +38,40 @@ export default function RefrigerationSolutions() {
 
   const solutionItems = [
     {
-      num: '01 / 06',
+      num: '01 / 03',
       title: {
-        en: 'Ammonia Screw Compressor Packages',
-        ar: 'حزم ضواغط الأمونيا اللولبية'
+        en: 'Screw Refrigeration Packages',
+        ar: 'حزم التبريد بالضواغط اللولبية'
       },
       desc: {
-        en: 'Heavy-duty natural refrigerant screw compressor packages delivering superior COP and zero-GWP eco-compliance.',
-        ar: 'حزم ضواغط لولبية متينة تعمل بالمبردات الطبيعية وتوفر أعلى معامل أداء تشغيلي مع الامتثال البيئي.'
+        en: 'Integrated screw-compressor refrigeration packages designed for industrial cooling applications, with configurations selected according to capacity, operating conditions and system requirements.',
+        ar: 'حزم تبريد متكاملة بالضواغط اللولبية مصممة لتطبيقات التبريد الصناعي، مع اختيار التكوينات وفقاً للسعة وظروف التشغيل ومتطلبات النظام.'
       },
       image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
     },
     {
-      num: '02 / 06',
+      num: '02 / 03',
       title: {
-        en: 'Cold Storage & Turnkey Blast Freezers',
-        ar: 'غرف التبريد الصناعية والتجميد السريع'
+        en: 'Semi-Hermetic Reciprocating Compressors',
+        ar: 'الضواغط الترددية شبه المحكمة'
       },
       desc: {
-        en: 'Turnkey industrial cold room engineering, spiral blast freezers, and deep-freeze logistics infrastructure.',
-        ar: 'هندسة غرف التبريد الصناعية الجاهزة للتشغيل، ومجمدات التبريد السريع، وبنية سلاسل الإمداد المبردة.'
+        en: 'Semi-hermetic reciprocating compressor technologies supporting refrigeration applications where operating range, capacity and system configuration are key selection considerations.',
+        ar: 'تقنيات الضواغط الترددية شبه المحكمة التي تدعم تطبيقات التبريد حيث يُعد نطاق التشغيل والسعة وتكوين النظام من أهم اعتبارات الاختيار.'
       },
       image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80'
     },
     {
-      num: '03 / 06',
+      num: '03 / 03',
       title: {
-        en: 'Process Gas Refrigeration Skids',
-        ar: 'تبريد غازات العمليات الصناعية'
+        en: 'KHIONE Screw Refrigeration Compressors',
+        ar: 'ضواغط التبريد اللولبية KHIONE'
       },
       desc: {
-        en: 'Custom-built refrigeration packages for petrochemical refineries, gas recovery, and chemical synthesis.',
-        ar: 'أنظمة تبريد مخصصة لمصافي البتروكيماويات، واستخلاص الغازات، وعمليات التصنيع الكيميائي الدقيقة.'
+        en: 'KHIONE screw compressor technologies for industrial refrigeration applications, supporting equipment selection according to cooling capacity and operating requirements.',
+        ar: 'تقنيات ضواغط التبريد اللولبية KHIONE لتطبيقات التبريد الصناعي، لدعم اختيار المعدات وفقاً لسعة التبريد ومتطلبات التشغيل.'
       },
       image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '04 / 06',
-      title: {
-        en: 'Low-Temperature Brine & Glycol Systems',
-        ar: 'أنظمة تبريد المحاليل منخفضة الحرارة'
-      },
-      desc: {
-        en: 'Engineered secondary refrigerant systems delivering continuous cooling down to sub-zero industrial process requirements.',
-        ar: 'أنظمة وسائط تبريد ثانوية متقدمة توفر تبريداً مستمراً يلبي متطلبات العمليات الصناعية تحت الصفر.'
-      },
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '05 / 06',
-      title: {
-        en: 'Evaporative Condensers & Heat Rejection',
-        ar: 'المكثفات التبخيرية وأبراج التبريد'
-      },
-      desc: {
-        en: 'Advanced heat rejection systems offering ultra-low water consumption and maximum thermodynamic efficiency in hot climates.',
-        ar: 'أنظمة متقدمة للتخلص من الحرارة توفر استهلاكاً منخفضاً للمياه وكفاءة ديناميكية حرارية قصوى في المناخ الحار.'
-      },
-      image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '06 / 06',
-      title: {
-        en: 'Retrofit & Natural Refrigerant Conversions',
-        ar: 'التحديث وتحويل وسائط التبريد'
-      },
-      desc: {
-        en: 'Comprehensive compressor overhauls, eco-refrigerant conversions, and smart automation retrofits maximizing lifecycle.',
-        ar: 'عمرات شاملة للضواغط، وتحويل وسائط التبريد الصديقة للبيئة، وتحديثات التحكم الذكي لإطالة العمر التشغيلي.'
-      },
-      image: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80'
     }
   ]
 
@@ -267,13 +231,13 @@ export default function RefrigerationSolutions() {
             <div className="space-y-4 text-start">
               <h2 className="text-3xl font-extrabold tracking-tight leading-tight">
                 {locale === 'ar'
-                  ? 'حلول هندسية متقدمة للتبريد الصناعي وسلاسل التبريد'
-                  : 'Engineering Solutions for Industrial Refrigeration'}
+                  ? 'التكييف والتبريد الصناعي'
+                  : 'Air Conditioning & Refrigeration'}
               </h2>
               <p className="text-slate-100 text-sm leading-relaxed">
                 {locale === 'ar'
-                  ? 'نقدم حزم ضواغط تبريد صناعية متقدمة وأنظمة أمونيا وحلول تبريد وتجميد موفرة للطاقة مصممة للعمل الشاق في أقسى البيئات.'
-                  : 'Delivering advanced ammonia compressor packages, process refrigeration skids, and energy-efficient cold chain solutions engineered for continuous industrial operations.'}
+                  ? 'تقنيات التبريد وتكييف الهواء التي تدعم متطلبات إدارة درجات الحرارة عبر التطبيقات التجارية والصناعية.'
+                  : 'Cooling and refrigeration technologies supporting temperature management requirements across commercial and industrial applications.'}
               </p>
             </div>
             <Link
