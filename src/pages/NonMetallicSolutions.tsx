@@ -47,7 +47,7 @@ export default function NonMetallicSolutions() {
         en: 'Corrosion-resistant composite piping systems engineered for chemical processing, desalination, and industrial fluid transport under demanding operating conditions.',
         ar: 'أنظمة أنابيب مركبة مقاومة للتآكل مصممة للمعالجة الكيميائية وتحلية المياه ونقل السوائل الصناعية في ظروف التشغيل الصعبة.'
       },
-      image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/36176840/pexels-photo-36176840/free-photo-of-aerial-view-of-dubai-port-and-cityscape.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '02 / 04',
@@ -59,7 +59,7 @@ export default function NonMetallicSolutions() {
         en: 'Custom-engineered FRP and dual-laminate storage tanks and vessels designed for safe containment of aggressive chemicals and industrial effluents.',
         ar: 'خزانات وأوعية تخزين مصممة هندسياً من FRP والصفائح المزدوجة لاحتواء المواد الكيميائية القوية والمخلفات الصناعية بأمان.'
       },
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/36176843/pexels-photo-36176843/free-photo-of-industrial-waterfront-view-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '03 / 04',
@@ -71,7 +71,7 @@ export default function NonMetallicSolutions() {
         en: 'Lightweight, non-conductive composite gratings, cable trays, ladders, and structural profiles built for harsh offshore and corrosive plant environments.',
         ar: 'حواجز شبكية وحوامل كابلات وسلالم ومقاطع إنشائية مركبة خفيفة الوزن وغير موصلة للكهرباء مصممة للبيئات البحرية والمصانع المسببة للتآكل.'
       },
-      image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/19612315/pexels-photo-19612315/free-photo-of-cruise-ships-moored-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '04 / 04',
@@ -83,7 +83,7 @@ export default function NonMetallicSolutions() {
         en: 'Weather-resistant GFRP lighting poles, SMC meter boxes, and custom-molded composite enclosures engineered for long-term outdoor and industrial durability.',
         ar: 'أعمدة إنارة من GFRP مقاومة للعوامل الجوية وصناديق عدادات SMC وحاويات مركبة مخصصة مصممة للمتانة طويلة الأمد في البيئات الخارجية والصناعية.'
       },
-      image: 'https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.unsplash.com/photo-1580674684081-7617fbf3d745?auto=format&fit=crop&w=800&q=80'
     }
   ]
 
@@ -267,7 +267,7 @@ export default function NonMetallicSolutions() {
         <section className="relative w-full min-h-[450px] py-16 rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/60 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.pexels.com/photos/19612315/pexels-photo-19612315/free-photo-of-cruise-ships-moored-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=1400"
             alt="Non Metallic Solution"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -520,7 +520,7 @@ export default function NonMetallicSolutions() {
       </section>
 
       {/* Industrial Challenge CTA */}
-      <IndustrialChallengeCTA bgImage="https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=1200&q=80" />
+      <IndustrialChallengeCTA bgImage="https://images.pexels.com/photos/36176843/pexels-photo-36176843/free-photo-of-industrial-waterfront-view-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=1200" />
     </div>
   )
 }

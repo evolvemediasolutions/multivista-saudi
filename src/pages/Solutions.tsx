@@ -50,7 +50,7 @@ export default function Solutions() {
         <section className="relative w-full h-[450px] rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/50 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.pexels.com/photos/36176843/pexels-photo-36176843/free-photo-of-industrial-waterfront-view-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=1200"
             alt=""
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -131,7 +131,7 @@ export default function Solutions() {
       </section>
 
       {/* Reusable Challenge CTA */}
-      <IndustrialChallengeCTA bgImage="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80" />
+      <IndustrialChallengeCTA bgImage="https://images.pexels.com/photos/31006509/pexels-photo-31006509/free-photo-of-dubai-skyline-view-from-sheikh-zayed-road.jpeg?auto=compress&cs=tinysrgb&w=1200" />
 
     </div>
   )

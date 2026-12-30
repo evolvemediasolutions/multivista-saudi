@@ -47,7 +47,7 @@ export default function RefrigerationSolutions() {
         en: 'Cooling and refrigeration technologies supporting temperature management requirements across commercial and industrial applications.',
         ar: 'تقنيات التبريد وتكييف الهواء التي تدعم متطلبات إدارة درجات الحرارة عبر التطبيقات التجارية والصناعية.'
       },
-      image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/28350360/pexels-photo-28350360/free-photo-of-dubai-marina-dubai-uae.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '02 / 04',
@@ -59,7 +59,7 @@ export default function RefrigerationSolutions() {
         en: 'Integrated screw-compressor refrigeration packages designed for industrial cooling applications, with configurations selected according to capacity, operating conditions and system requirements.',
         ar: 'حزم تبريد متكاملة بالضواغط اللولبية مصممة لتطبيقات التبريد الصناعي، مع اختيار التكوينات وفقاً للسعة وظروف التشغيل ومتطلبات النظام.'
       },
-      image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/36176843/pexels-photo-36176843/free-photo-of-industrial-waterfront-view-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '03 / 04',
@@ -71,7 +71,7 @@ export default function RefrigerationSolutions() {
         en: 'Semi-hermetic reciprocating compressor technologies supporting refrigeration applications where operating range, capacity and system configuration are key selection considerations.',
         ar: 'تقنيات الضواغط الترددية شبه المحكمة التي تدعم تطبيقات التبريد حيث يُعد نطاق التشغيل والسعة وتكوين النظام من أهم اعتبارات الاختيار.'
       },
-      image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/36176840/pexels-photo-36176840/free-photo-of-aerial-view-of-dubai-port-and-cityscape.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '04 / 04',
@@ -83,7 +83,7 @@ export default function RefrigerationSolutions() {
         en: 'KHIONE screw compressor technologies for industrial refrigeration applications, supporting equipment selection according to cooling capacity and operating requirements.',
         ar: 'تقنيات ضواغط التبريد اللولبية KHIONE لتطبيقات التبريد الصناعي، لدعم اختيار المعدات وفقاً لسعة التبريد ومتطلبات التشغيل.'
       },
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/16494371/pexels-photo-16494371/free-photo-of-worker-with-red-cap-standing-on-rooftop.jpeg?auto=compress&cs=tinysrgb&w=800'
     }
   ]
 
@@ -212,7 +212,7 @@ export default function RefrigerationSolutions() {
         <section className="relative w-full min-h-[450px] py-16 rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/65 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1920&q=80"
+            src="https://images.pexels.com/photos/36176840/pexels-photo-36176840/free-photo-of-aerial-view-of-dubai-port-and-cityscape.jpeg?auto=compress&cs=tinysrgb&w=1600"
             alt="Refrigeration Solutions"
             className="absolute inset-0 w-full h-full object-cover"
           />

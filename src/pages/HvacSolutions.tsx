@@ -47,7 +47,7 @@ export default function HvacSolutions() {
         en: 'High-efficiency centrifugal and screw chillers engineered for large-scale central plants, process cooling, and district cooling.',
         ar: 'مبردات طاردة مركزية ولولبية عالية الكفاءة مصممة لتبريد العمليات الصناعية والمحطات المركزية وتبريد المناطق.'
       },
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/28350360/pexels-photo-28350360/free-photo-of-dubai-marina-dubai-uae.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '02 / 06',
@@ -59,7 +59,7 @@ export default function HvacSolutions() {
         en: 'Robust, compact air-cooled chiller systems engineered to operate continuously up to 55°C desert ambient temperatures.',
         ar: 'أنظمة مبردات مدمجة مبردة بالهواء مصممة خصيصاً للعمل المتواصل في درجات حرارة صحراوية تصل إلى 55 مئوية.'
       },
-      image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80'
     },
     {
       num: '03 / 06',
@@ -71,7 +71,7 @@ export default function HvacSolutions() {
         en: 'Advanced TURBOLEV magnetic levitation centrifugal chillers offering industry-leading part-load IPLV and near-silent operation.',
         ar: 'مبردات توربوليف الطاردة المركزية ذات الرفع المغناطيسي التي توفر أعلى كفاءة تحميل جزئي (IPLV) وتشغيلاً فائق الهدوء.'
       },
-      image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/1436119/pexels-photo-1436119.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '04 / 06',
@@ -83,7 +83,7 @@ export default function HvacSolutions() {
         en: 'Purpose-built data center chillers featuring fast restart, elevated chilled water temperature compatibility, and N+1 redundancy.',
         ar: 'مبردات مخصصة لمراكز البيانات تتميز بإعادة تشغيل فائقة السرعة وتوافق مع درجات مياه مرتفعة ونظام احتياطي N+1.'
       },
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.unsplash.com/photo-1745750434535-5943ef2fd31a?auto=format&fit=crop&w=800&q=80'
     },
     {
       num: '05 / 06',
@@ -95,7 +95,7 @@ export default function HvacSolutions() {
         en: 'Air-to-water and water-to-water industrial heat recovery heat pumps extracting waste thermal energy for process heating and hot water.',
         ar: 'مضخات حرارية صناعية لاسترداد الطاقة الحرارية المهدرة واستخدامها في تسخين العمليات والمياه الصناعية.'
       },
-      image: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/16494371/pexels-photo-16494371/free-photo-of-worker-with-red-cap-standing-on-rooftop.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '06 / 06',
@@ -107,7 +107,7 @@ export default function HvacSolutions() {
         en: 'Large-tonnage modular chillers and series-counterflow chilled water configurations engineered for regional district energy infrastructure.',
         ar: 'مبردات نمطية ذات سعة أطنان فائقة وتكوينات تدفق متعاكس لمحطات تبريد المناطق وتوليد الطاقة الإقليمية.'
       },
-      image: 'https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/30554306/pexels-photo-30554306/free-photo-of-vibrant-dubai-marina-skyline-at-night.jpeg?auto=compress&cs=tinysrgb&w=800'
     }
   ]
 
@@ -236,7 +236,7 @@ export default function HvacSolutions() {
         <section className="relative w-full min-h-[450px] py-16 rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/65 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1920&q=80"
+            src="https://images.pexels.com/photos/28350360/pexels-photo-28350360/free-photo-of-dubai-marina-dubai-uae.jpeg?auto=compress&cs=tinysrgb&w=1600"
             alt="HVAC Solutions"
             className="absolute inset-0 w-full h-full object-cover"
           />

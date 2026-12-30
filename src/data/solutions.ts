@@ -45,7 +45,7 @@ export const solutionsData: Solution[] = [
         'أنظمة تعزيز ضغط الغاز العالي'
       ]
     },
-    image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.pexels.com/photos/36176843/pexels-photo-36176843/free-photo-of-industrial-waterfront-view-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=1000',
     partners: ['kirloskar-pneumatic']
   },
   {
@@ -74,7 +74,7 @@ export const solutionsData: Solution[] = [
         'مكثفات تبخيرية ومبردات محاليل ثانوية متقدمة'
       ]
     },
-    image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.pexels.com/photos/36176840/pexels-photo-36176840/free-photo-of-aerial-view-of-dubai-port-and-cityscape.jpeg?auto=compress&cs=tinysrgb&w=1000',
     partners: ['kirloskar-pneumatic']
   },
   {
@@ -103,7 +103,7 @@ export const solutionsData: Solution[] = [
         'مضخات حرارية صناعية وأنظمة استرداد الطاقة والحرارة'
       ]
     },
-    image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.pexels.com/photos/28350360/pexels-photo-28350360/free-photo-of-dubai-marina-dubai-uae.jpeg?auto=compress&cs=tinysrgb&w=1000',
     partners: ['kirloskar-chillers']
   },
   {
@@ -132,7 +132,7 @@ export const solutionsData: Solution[] = [
         'مراقبة حالة المعدات والقياس عن بعد لإنترنت الأشياء'
       ]
     },
-    image: 'https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.pexels.com/photos/31006509/pexels-photo-31006509/free-photo-of-dubai-skyline-view-from-sheikh-zayed-road.jpeg?auto=compress&cs=tinysrgb&w=1000',
     partners: ['rockwell-automation', 'hms-networks', 'prosoft-technology']
   },
   {
@@ -161,7 +161,7 @@ export const solutionsData: Solution[] = [
         'مقاطع هيكلية وسلالم صناعية متطورة ومخصصة'
       ]
     },
-    image: 'https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.pexels.com/photos/19612315/pexels-photo-19612315/free-photo-of-cruise-ships-moored-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=1000',
     partners: ['epp-composites']
   },
   {
@@ -190,7 +190,7 @@ export const solutionsData: Solution[] = [
         'أنظمة كهربائية وديزل متوافقة مع معيار NFPA 20'
       ]
     },
-    image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.pexels.com/photos/16494371/pexels-photo-16494371/free-photo-of-worker-with-red-cap-standing-on-rooftop.jpeg?auto=compress&cs=tinysrgb&w=1000',
     partners: ['spp-pumps']
   }
 ]

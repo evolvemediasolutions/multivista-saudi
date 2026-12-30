@@ -59,7 +59,7 @@ export default function FirePumpSolutions() {
         en: 'Split-case, end-suction, and vertical turbine fire pump technologies selected according to required flow, head, and facility water source conditions.',
         ar: 'تقنيات مضخات الحريق ذات الغلاف المنقسم والسحب الطرفي والتوربينية الرأسية المختارة وفقاً لمعدل التدفق والرفع وظروف مصدر المياه.'
       },
-      image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/36176840/pexels-photo-36176840/free-photo-of-aerial-view-of-dubai-port-and-cityscape.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '03 / 04',
@@ -83,7 +83,7 @@ export default function FirePumpSolutions() {
         en: 'Corrosion-resistant fire water pump packages built with specialized alloys to protect oil and gas platforms, refineries, and critical energy assets.',
         ar: 'حزم مضخات مياه حريق مقاومة للتآكل مصنوعة من سبائك متخصصة لحماية منصات النفط والغاز والمصافي وأصول الطاقة الحيوية.'
       },
-      image: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/36176843/pexels-photo-36176843/free-photo-of-industrial-waterfront-view-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=800'
     }
   ]
 
@@ -267,7 +267,7 @@ export default function FirePumpSolutions() {
         <section className="relative w-full min-h-[450px] py-16 rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/60 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.pexels.com/photos/16494371/pexels-photo-16494371/free-photo-of-worker-with-red-cap-standing-on-rooftop.jpeg?auto=compress&cs=tinysrgb&w=1400"
             alt="Fire Pump Solutions"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -530,7 +530,7 @@ export default function FirePumpSolutions() {
       </section>
 
       {/* 5. Bottom CTA Section */}
-      <IndustrialChallengeCTA bgImage="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" />
+      <IndustrialChallengeCTA bgImage="https://images.pexels.com/photos/30554306/pexels-photo-30554306/free-photo-of-vibrant-dubai-marina-skyline-at-night.jpeg?auto=compress&cs=tinysrgb&w=1200" />
     </div>
   )
 }

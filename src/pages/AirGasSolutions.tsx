@@ -47,7 +47,7 @@ export default function AirGasSolutions() {
         en: 'Reliable compressed air solutions designed to support efficient and dependable industrial operations.',
         ar: 'حلول هواء مضغوط موثوقة مصممة لدعم العمليات الصناعية بكفاءة واعتمادية عالية.'
       },
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/36176843/pexels-photo-36176843/free-photo-of-industrial-waterfront-view-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=1000'
     },
     {
       num: '02 / 02',
@@ -59,7 +59,7 @@ export default function AirGasSolutions() {
         en: 'Gas compression solutions designed to support safe, reliable, and efficient industrial processes.',
         ar: 'حلول ضغط غاز مصممة لدعم العمليات الصناعية الآمنة والموثوقة والفعالة.'
       },
-      image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/36176840/pexels-photo-36176840/free-photo-of-aerial-view-of-dubai-port-and-cityscape.jpeg?auto=compress&cs=tinysrgb&w=1000'
     }
   ]
 
@@ -299,7 +299,7 @@ export default function AirGasSolutions() {
         <section className="relative w-full min-h-[450px] py-16 rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/60 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.pexels.com/photos/36176843/pexels-photo-36176843/free-photo-of-industrial-waterfront-view-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=1400"
             alt="Air & Gas Solutions"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -552,7 +552,7 @@ export default function AirGasSolutions() {
       </section>
 
       {/* Industrial Challenge CTA */}
-      <IndustrialChallengeCTA bgImage="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80" />
+      <IndustrialChallengeCTA bgImage="https://images.pexels.com/photos/36176840/pexels-photo-36176840/free-photo-of-aerial-view-of-dubai-port-and-cityscape.jpeg?auto=compress&cs=tinysrgb&w=1200" />
     </div>
   )
 }

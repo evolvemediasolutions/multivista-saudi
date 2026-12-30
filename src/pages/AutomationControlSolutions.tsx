@@ -47,7 +47,7 @@ export default function AutomationControlSolutions() {
         en: 'Integrated control architectures for machine automation, process control and coordinated industrial operations.',
         ar: 'بُنى تحكم متكاملة لأتمتة الآلات والتحكم في العمليات وتنسيق العمليات الصناعية.'
       },
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/31006509/pexels-photo-31006509/free-photo-of-dubai-skyline-view-from-sheikh-zayed-road.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '02 / 07',
@@ -59,7 +59,7 @@ export default function AutomationControlSolutions() {
         en: 'Industrial robotics and collaborative automation solutions for handling, assembly and repetitive production processes.',
         ar: 'حلول الروبوتات الصناعية والأتمتة التعاونية للمناولة والتجميع وعمليات الإنتاج المتكررة.'
       },
-      image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/36176843/pexels-photo-36176843/free-photo-of-industrial-waterfront-view-in-dubai.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '03 / 07',
@@ -71,7 +71,7 @@ export default function AutomationControlSolutions() {
         en: 'Industrial networking and security technologies designed to support reliable connectivity and protect operational systems.',
         ar: 'تقنيات الشبكات الصناعية والأمن السيبراني المصممة لدعم الاتصال الموثوق وحماية الأنظمة التشغيلية.'
       },
-      image: 'https://images.unsplash.com/photo-1544256718-3bcf237f3974?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/18042456/pexels-photo-18042456/free-photo-of-dubai-canal-arch-bridge-illuminated-at-night.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '04 / 07',
@@ -83,7 +83,7 @@ export default function AutomationControlSolutions() {
         en: 'Communication technologies and connected devices that enable data exchange across machines, systems and industrial networks.',
         ar: 'تقنيات الاتصال والأجهزة المتصلة التي تتيح تبادل البيانات عبر الآلات والأنظمة والشبكات الصناعية.'
       },
-      image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/36176840/pexels-photo-36176840/free-photo-of-aerial-view-of-dubai-port-and-cityscape.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '05 / 07',
@@ -95,7 +95,7 @@ export default function AutomationControlSolutions() {
         en: 'Industrial vision technologies for automated inspection, defect detection and consistent quality assessment.',
         ar: 'تقنيات الرؤية الصناعية للفحص الآلي واكتشاف العيوب وتقييم الجودة بشكل متسق.'
       },
-      image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/8939110/pexels-photo-8939110.jpeg?auto=compress&cs=tinysrgb&w=800'
     },
     {
       num: '06 / 07',
@@ -107,7 +107,7 @@ export default function AutomationControlSolutions() {
         en: 'Applied AI technologies supporting industrial monitoring, analytics and operational decision-making.',
         ar: 'تقنيات الذكاء الاصطناعي التطبيقية لدعم المراقبة الصناعية والتحليلات واتخاذ القرارات التشغيلية.'
       },
-      image: 'https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.unsplash.com/photo-1745750434535-5943ef2fd31a?auto=format&fit=crop&w=800&q=80'
     },
     {
       num: '07 / 07',
@@ -119,7 +119,7 @@ export default function AutomationControlSolutions() {
         en: 'Engineered panels, enclosures and infrastructure solutions for industrial control and automation environments.',
         ar: 'لوحات تحكم مصممة هندسياً وحاويات وحلول بنية تحتية لبيئات التحكم والأتمتة الصناعية.'
       },
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80'
+      image: 'https://images.pexels.com/photos/16494371/pexels-photo-16494371/free-photo-of-worker-with-red-cap-standing-on-rooftop.jpeg?auto=compress&cs=tinysrgb&w=800'
     }
   ]
 
@@ -303,7 +303,7 @@ export default function AutomationControlSolutions() {
         <section className="relative w-full min-h-[450px] py-16 rounded-3xl overflow-hidden bg-slate-900 text-white flex items-center justify-center">
           <div className="absolute inset-0 bg-black/60 z-10"></div>
           <img
-            src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.pexels.com/photos/31006509/pexels-photo-31006509/free-photo-of-dubai-skyline-view-from-sheikh-zayed-road.jpeg?auto=compress&cs=tinysrgb&w=1400"
             alt="Automation & Control Solutions"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -582,7 +582,7 @@ export default function AutomationControlSolutions() {
       </section>
 
       {/* 5. Bottom CTA Section */}
-      <IndustrialChallengeCTA bgImage="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80" />
+      <IndustrialChallengeCTA bgImage="https://images.pexels.com/photos/18042456/pexels-photo-18042456/free-photo-of-dubai-canal-arch-bridge-illuminated-at-night.jpeg?auto=compress&cs=tinysrgb&w=1200" />
     </div>
   )
 }
