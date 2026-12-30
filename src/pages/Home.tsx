@@ -5,6 +5,7 @@ import { ArrowRight, ArrowLeft, Shield, Lightbulb, Users, RefreshCw, ChevronLeft
 import { industriesData } from '../data/industries'
 import { solutionsData } from '../data/solutions'
 import IndustrialChallengeCTA from '../components/ui/IndustrialChallengeCTA'
+import GlobalPresenceMap from '../components/GlobalPresenceMap'
 
 export default function Home() {
   const { locale, dir } = useLanguage()
@@ -531,6 +532,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Global Presence Interactive Map (Saudi Primary Hub) */}
+      <GlobalPresenceMap />
 
       {/* 3. About 3T (Redesigned Split Layout) */}
       <section className="py-24 px-4 max-w-[1360px] mx-auto my-12">
