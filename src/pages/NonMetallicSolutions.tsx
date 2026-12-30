@@ -38,100 +38,52 @@ export default function NonMetallicSolutions() {
 
   const solutionItems = [
     {
-      num: '01 / 08',
+      num: '01 / 04',
       title: {
         en: 'FRP & GRP Piping Systems',
         ar: 'أنظمة أنابيب FRP و GRP'
       },
       desc: {
-        en: 'High-strength, corrosion-resistant composite piping engineered for demanding process fluids.',
-        ar: 'أنابيب مركبة عالية القوة ومقاومة للتآكل مصممة لنقل سوائل العمليات الصناعية الصعبة.'
+        en: 'Corrosion-resistant composite piping systems engineered for chemical processing, desalination, and industrial fluid transport under demanding operating conditions.',
+        ar: 'أنظمة أنابيب مركبة مقاومة للتآكل مصممة للمعالجة الكيميائية وتحلية المياه ونقل السوائل الصناعية في ظروف التشغيل الصعبة.'
       },
       image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
     },
     {
-      num: '02 / 08',
+      num: '02 / 04',
       title: {
-        en: 'Chemical Storage Tanks',
-        ar: 'خزانات تخزين المواد الكيميائية'
+        en: 'Chemical Storage & Process Vessels',
+        ar: 'خزانات المواد الكيميائية وأوعية العمليات'
       },
       desc: {
-        en: 'Custom-engineered composite tanks and process vessels offering superior chemical resistance.',
-        ar: 'خزانات وأوعية عمليات مركبة مصممة هندسياً لتوفير مقاومة كيميائية استثنائية.'
+        en: 'Custom-engineered FRP and dual-laminate storage tanks and vessels designed for safe containment of aggressive chemicals and industrial effluents.',
+        ar: 'خزانات وأوعية تخزين مصممة هندسياً من FRP والصفائح المزدوجة لاحتواء المواد الكيميائية القوية والمخلفات الصناعية بأمان.'
       },
       image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'
     },
     {
-      num: '03 / 08',
+      num: '03 / 04',
       title: {
-        en: 'Underground Tanks (UGST)',
-        ar: 'خزانات التخزين تحت الأرض (UGST)'
+        en: 'Pultruded Profiles & Structural Gratings',
+        ar: 'المقاطع الإنشائية والحواجز الشبكية'
       },
       desc: {
-        en: 'Robust double-wall underground tanks engineered for fuel, chemical, and effluent containment.',
-        ar: 'خزانات متينة مزدوجة الجدار تحت الأرض مصممة لاحتواء الوقود والكيماويات ومياه الصرف.'
-      },
-      image: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '04 / 08',
-      title: {
-        en: 'Molded & Pultruded Gratings',
-        ar: 'حواجز وشبكات FRP المقاومة'
-      },
-      desc: {
-        en: 'Slip-resistant, non-corrosive FRP gratings and walkways for hazardous plant floors.',
-        ar: 'حواجز وممرات مشاة من FRP مقاومة للانزلاق والتآكل لأرضيات المصانع والمواقع الخطرة.'
+        en: 'Lightweight, non-conductive composite gratings, cable trays, ladders, and structural profiles built for harsh offshore and corrosive plant environments.',
+        ar: 'حواجز شبكية وحوامل كابلات وسلالم ومقاطع إنشائية مركبة خفيفة الوزن وغير موصلة للكهرباء مصممة للبيئات البحرية والمصانع المسببة للتآكل.'
       },
       image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80'
     },
     {
-      num: '05 / 08',
+      num: '04 / 04',
       title: {
-        en: 'FRP Cable Trays & Raceways',
-        ar: 'حوامل كابلات ومسارات FRP'
+        en: 'Composite Utility Poles & Enclosures',
+        ar: 'أعمدة المرافق والحاويات المركبة'
       },
       desc: {
-        en: 'Non-conductive, fire-retardant cable management systems designed for chemical zones.',
-        ar: 'أنظمة إدارة كابلات غير موصلة للكهرباء ومثبطة للهب مصممة للمناطق الكيميائية والبحرية.'
-      },
-      image: 'https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '06 / 08',
-      title: {
-        en: 'Structural Pultruded Profiles',
-        ar: 'مقاطع وهياكل سحب الألياف الإنشائية'
-      },
-      desc: {
-        en: 'Lightweight, ultra-durable composite beams, channels, and structural sections.',
-        ar: 'كمرات وقنوات وهياكل مقطعية مركبة خفيفة الوزن وفائقة المتانة كبديل للصلب.'
+        en: 'Weather-resistant GFRP lighting poles, SMC meter boxes, and custom-molded composite enclosures engineered for long-term outdoor and industrial durability.',
+        ar: 'أعمدة إنارة من GFRP مقاومة للعوامل الجوية وصناديق عدادات SMC وحاويات مركبة مخصصة مصممة للمتانة طويلة الأمد في البيئات الخارجية والصناعية.'
       },
       image: 'https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '07 / 08',
-      title: {
-        en: 'FRP Ladders & Safety Cages',
-        ar: 'سلالم وأقفاص أمان صناعية'
-      },
-      desc: {
-        en: 'Non-sparking, dielectric safety ladders designed for safe access in harsh facilities.',
-        ar: 'سلالم أمان عازلة كهربائياً وغير مولدة للشرر للوصول الآمن في المنشآت الصناعية.'
-      },
-      image: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '08 / 08',
-      title: {
-        en: 'Lighting Poles & Meter Boxes',
-        ar: 'أعمدة الإنارة وصناديق العدادات'
-      },
-      desc: {
-        en: 'Weatherproof, corrosion-proof lighting poles and enclosures for municipal and industrial utilities.',
-        ar: 'أعمدة إنارة وصناديق كهربائية مقاومة للعوامل الجوية والتآكل للمرافق البلدية والصناعية.'
-      },
-      image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80'
     }
   ]
 
