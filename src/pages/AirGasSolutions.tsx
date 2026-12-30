@@ -1,7 +1,6 @@
-import { useState, useRef, useEffect } from 'react'
+import { useState, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { useLanguage } from '../context/LanguageContext'
-import { getProducts } from '../services/graphql'
 import { ChevronLeft, ChevronRight, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react'
 import IndustrialChallengeCTA from '../components/ui/IndustrialChallengeCTA'
 
@@ -37,126 +36,32 @@ export default function AirGasSolutions() {
     }
   }
 
-  const staticSolutionItems = [
+  const items = [
     {
-      num: '01 / 08',
+      num: '01 / 02',
       title: {
-        en: 'Air Compressors',
-        ar: 'ضواغط الهواء'
+        en: 'Compressed Air Solutions',
+        ar: 'حلول الهواء المضغوط'
       },
       desc: {
-        en: 'Efficient air compressors engineered for continuous industrial duty.',
-        ar: 'ضواغط هواء عالية الكفاءة مصممة للعمل الصناعي الشاق والمستمر.'
+        en: 'Reliable compressed air solutions designed to support efficient and dependable industrial operations.',
+        ar: 'حلول هواء مضغوط موثوقة مصممة لدعم العمليات الصناعية بكفاءة واعتمادية عالية.'
       },
       image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'
     },
     {
-      num: '02 / 08',
+      num: '02 / 02',
       title: {
-        en: 'Gas Compressors',
-        ar: 'ضواغط الغاز'
+        en: 'Gas Compression Solutions',
+        ar: 'حلول ضغط الغاز'
       },
       desc: {
-        en: 'Reliable gas compression for demanding process applications.',
-        ar: 'ضغط غاز موثوق يلبي متطلبات تطبيقات العمليات الصناعية الدقيقة.'
+        en: 'Gas compression solutions designed to support safe, reliable, and efficient industrial processes.',
+        ar: 'حلول ضغط غاز مصممة لدعم العمليات الصناعية الآمنة والموثوقة والفعالة.'
       },
       image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '03 / 08',
-      title: {
-        en: 'Compressed Air Systems',
-        ar: 'أنظمة الهواء المضغوط'
-      },
-      desc: {
-        en: 'Complete compressed air systems designed for performance.',
-        ar: 'أنظمة هواء مضغوط متكاملة مصممة لأعلى كفاءة وأداء تشغيلي.'
-      },
-      image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '04 / 08',
-      title: {
-        en: 'Air Treatment',
-        ar: 'معالجة وتنقية الهواء'
-      },
-      desc: {
-        en: 'Air treatment that protects equipment and improves quality.',
-        ar: 'معالجة متطورة للهواء تحمي المعدات وتحسن جودة العمليات.'
-      },
-      image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '05 / 08',
-      title: {
-        en: 'Dryers & Filters',
-        ar: 'المجففات والفلاتر'
-      },
-      desc: {
-        en: 'Dryers and filters that deliver clean, dry compressed air.',
-        ar: 'مجففات وفلاتر توفر هواءً مضغوطاً فائق النقاء والجفاف.'
-      },
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '06 / 08',
-      title: {
-        en: 'Gas Generation',
-        ar: 'توليد الغاز في الموقع'
-      },
-      desc: {
-        en: 'On-site gas generation for consistent, cost-effective supply.',
-        ar: 'أنظمة توليد الغاز في الموقع لإمداد مستمر، فعال واقتصادي.'
-      },
-      image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '07 / 08',
-      title: {
-        en: 'Air Distribution',
-        ar: 'شبكات توزيع الهواء'
-      },
-      desc: {
-        en: 'Efficient distribution systems for plant-wide air delivery.',
-        ar: 'شبكات توزيع عالية الكفاءة لتوصيل الهواء عبر جميع أرجاء المنشأة.'
-      },
-      image: 'https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=800&q=80'
-    },
-    {
-      num: '08 / 08',
-      title: {
-        en: 'Service & Maintenance',
-        ar: 'الخدمة والصيانة'
-      },
-      desc: {
-        en: 'Expert service that maximizes uptime and efficiency.',
-        ar: 'خدمات هندسية متخصصة تضمن أعلى مستويات الجاهزية والإنتاجية.'
-      },
-      image: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80'
     }
   ]
-
-  const [items, setItems] = useState(staticSolutionItems)
-
-  useEffect(() => {
-    let mounted = true
-    getProducts().then((cmsProducts) => {
-      if (!mounted || !cmsProducts || cmsProducts.length === 0) return
-      const mechanical = cmsProducts.filter((p) => p.category === 'mechanical')
-      if (mechanical.length > 0) {
-        const dynamic = mechanical.map((p, idx) => ({
-          num: `0${idx + 1} / 0${mechanical.length}`,
-          title: p.title,
-          desc: p.description,
-          image: p.image,
-        }))
-        setItems([...dynamic, ...staticSolutionItems])
-      }
-    })
-    return () => {
-      mounted = false
-    }
-  }, [])
 
   const industries = [
     {
